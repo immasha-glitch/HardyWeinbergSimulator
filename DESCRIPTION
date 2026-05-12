@@ -1,0 +1,15 @@
+Package: HardyWeinbergSimulator
+Title: Interactive Simulator for Hardy-Weinberg Equilibrium
+Version: 0.1.0
+Authors@R: c(person("Maryia", "Meziak", email = "mariamezyak@gmail.com", role = c("aut", "cre")), 
+    person("Anastasijia", "Levdanskaya", email = "LevdanskayaAI@bsu.by", role = c("aut")))
+Description: This package allows user to creat simulation of HW equilibrium 
+    with their charcteristcs with visualisation.
+License: MIT + file LICENSE
+Imports:
+    ggplot2,
+    knitr
+Suggests:
+    testthat
+Encoding: UTF-8
+RoxygenNote: 8.0.0
